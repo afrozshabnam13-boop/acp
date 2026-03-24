@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>audio_video_image in htnl</title>
+    </head>
+    <body>
+        <h2>my favourite audio</h2>
+        <audio controls autoplay>
+            <source src=suryanatta-the-song-of-alone-410791.mp3 type="audio/mpeg">
+            your browser does not support audio tag.
+        </audio>
+
+
+        <h2>my favourite video</h2>
+        <video width="400" height="300" controls autoplay >
+            <source src=42389-431511573_medium.mp4 type="video/mp4">
+            your browser does not support audio tag.
+        </video>
+
+        <h2>my favourite image</h2>
+        <center>
+            <img src="football.avif" alt="" width="500" height="500">
+        </center>
+    </body>
+</html>
